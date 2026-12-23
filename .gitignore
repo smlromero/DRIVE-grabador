@@ -1,0 +1,9 @@
+config.json
+rclone.conf
+*.exe
+*.log
+*.mp4
+_en_curso/
+*.csv
+client_secret*.json
+*.env
